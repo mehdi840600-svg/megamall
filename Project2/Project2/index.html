@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Mall</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+    </style>
+</head>
+<body>
+<!-- ================= HEADER START ================= -->
+ <p class="abc">Upto 50% Off For Winter Season</p>
+<!-- ============ NAVBAR START ============ -->
+<header class="header" id="header">
+
+    <!-- Logo -->
+    <div class="logo">
+        <a href="index.html" >
+        <img src="assets/logo-50.png" alt="Mega Mall">
+        </a>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+        <input type="text" id="search-input" onkeyup="searchcards()" placeholder="Search products...">
+        <button onclick="searchcards()">🔍</button>
+    </div>
+
+    <!-- Right Icons + Dropdown -->
+    <div class="nav-icons">
+
+        <!-- Dropdown Menu -->
+        <div class="dropdown">
+            <button class="dropbtn">☰ Menu</button>
+            <div class="dropdown-content">
+                <a href="#contact-section">📞 Contact</a>
+                <a href="#testimonials">⭐ Testimonials</a>
+                <a href="#faq">❓ FAQ</a>
+            </div>
+        </div>
+
+        <!-- Cart -->
+        <div class="cart-wrapper" onclick="toggleCartBox()">
+            🛒 <span id="cart-count" class="cart-count">0</span>
+
+            <div id="cart-box" class="cart-box">
+                <h3>Your Cart</h3>
+                <div id="cart-items" class="cart-items"></div>
+            </div>
+        </div>
+
+    </div>
+
+</header>
+<!-- ============ NAVBAR END ============ -->
+
+
+
+    <div id="filter-buttons">
+        <button onclick="filtercards('All Deals')">All Deals</button>
+        <button onclick="filtercards('Electronics')">Electronics</button>
+        <button onclick="filtercards('Home & Living')">Home & Living</button>
+        <button onclick="filtercards('Beauty')">Beauty</button>
+        <button onclick="filtercards('Fashion')">Fashion</button>
+        <button onclick="filtercards('Grocery')">Grocery</button>
+    </div>
+
+    <!-- ⭐ CATEGORY SECTION -->
+    <section class="category-section">
+        <div class="category-box">
+            <img src="assets/banner.jpg">
+        </div>
+
+        <div class="category-grid">
+            <div class="cat-card">
+                <img src="assets/Black-aura-watch.webp">
+                <p>Flash Sale</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="assets/NNN09306.webp">
+                <p>Mega Deals</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="assets/b9f24818-6ddf-4688-8962-79b69583cac9.9df322229c9ac08b742d7846cbcbeb94.webp">
+                <p>Electronics</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="assets/b1.webp">
+                <p>Fashion</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="assets/How to furnish your home on a budget.webp">
+                <p>Home & Living</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="assets/Groceriess.jpg">
+                <p>Grocery</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 🔥 FLASH SALE SECTION -->
+    <section class="flash-sale">
+        <div class="flash-title">🔥 Flash Sale</div>
+        <div class="flash-timer">Ends in: <span id="timer"></span></div>
+
+        <div class="flash-products">
+            <div class="flash-card">
+                <img src="assets/earfun-air-mini-2-earbuds-in-pakistan-scaled_1024x1024.webp">
+                <p>Wireless Earbuds</p>
+                <p class="price">Rs 1,299</p>
+            </div>
+
+            <div class="flash-card">
+                <img src="assets/gts7-pro-smart-watch-view-6-en-jpg.webp">
+                <p>Smart Watch</p>
+                <p class="price">Rs 999</p>
+            </div>
+
+            <div class="flash-card">
+                <img src="assets/81sxn70NZ4L._AC_SL1500_-600x626.jpg-1.webp">
+                <p>Bluetooth Speaker</p>
+                <p class="price">Rs 799</p>
+            </div>
+
+            <div class="flash-card">
+                <img src="assets/48.jpg">
+                <p>Mobile Tripod</p>
+                <p class="price">Rs 650</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="card-container" class="card-container"></div>
+    
+        <section class="testimonials-section" id="testimonials">
+    <h2 class="testimonial-heading">What Our Customers Say</h2>
+
+    <div class="testimonial-container">
+
+        <!-- Slider Wrapper -->
+        <div class="testimonial-wrapper" id="testimonialWrapper">
+
+            <!-- Card 1 -->
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/120?img=12" class="testimonial-img">
+                <h3>Ali Raza</h3>
+                <p class="stars">★★★★★</p>
+                <p class="review">
+                    “MegaMall has the fastest delivery! Quality is always top-notch. Highly recommended.”
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/120?img=5" class="testimonial-img">
+                <h3>Sara Khan</h3>
+                <p class="stars">★★★★★</p>
+                <p class="review">
+                    “Amazing experience! Customer support helped me choose the perfect product.”
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="testimonial-card">
+                <img src="https://i.pravatar.cc/120?img=3" class="testimonial-img">
+                <h3>Hamza Ali</h3>
+                <p class="stars">★★★★★</p>
+                <p class="review">
+                    “Their packaging is premium and prices are unbeatable. MegaMall never disappoints.”
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="arrow left" onclick="prevTestimonial()">❮</button>
+        <button class="arrow right" onclick="nextTestimonial()">❯</button>
+
+        <!-- Dots -->
+        <div class="dots" id="testimonialDots"></div>
+
+    </div>
+</section>
+<section class="contact-section" id="contact-section">
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE (ABOUT BUSINESS) -->
+        <div class="contact-left">
+            <h2>About MegaMall</h2>
+            <p>
+                Welcome to <b>MegaMall</b> — your trusted online shopping destination where quality meets convenience.
+                We offer a wide range of products including electronics, fashion, beauty, grocery, and home essentials.
+                Our mission is to provide premium products, fast delivery, and excellent customer support.
+            </p>
+
+            <p>
+                Whether you're looking for top brands or affordable deals, MegaMall offers everything under one roof.
+                We believe in customer satisfaction and transparency — that’s why thousands of customers trust us daily.
+            </p>
+
+            <h3>Contact Details</h3>
+            <ul>
+                <li><b>Phone:</b> +92 300 1234567</li>
+                <li><b>Email:</b> support@megamall.com</li>
+                <li><b>Address:</b> Lahore, Pakistan</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT SIDE (FORM) -->
+        <div class="contact-right">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+                
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+                    <small class="error" id="messageError"></small>
+                </div>
+
+                <button type="submit" class="contact-btn">Send Message</button>
+
+                <p id="successMsg" class="success"></p>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+<!-- ⭐ FAQ SECTION ⭐ -->
+<section class="faq-section" id="faq">
+
+    <h2 class="faq-title">Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>What is MegaMall?</span>
+                <i class="faq-icon">+</i>
+            </div>
+            <div class="faq-answer">
+                MegaMall is an online shopping store offering electronics, fashion, home essentials,
+                beauty products, and more — all with fast delivery and trusted service.
+            </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How long does delivery take?</span>
+                <i class="faq-icon">+</i>
+            </div>
+            <div class="faq-answer">
+                Delivery usually takes 2–5 business days depending on your location.
+            </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Can I return a product?</span>
+                <i class="faq-icon">+</i>
+            </div>
+            <div class="faq-answer">
+                Yes! You can return any product within 7 days if it is unused and in original condition.
+            </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>How do I contact customer support?</span>
+                <i class="faq-icon">+</i>
+            </div>
+            <div class="faq-answer">
+                You can contact our support team via email or phone — details are available on the contact page.
+            </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Do you offer Cash on Delivery?</span>
+                <i class="faq-icon">+</i>
+            </div>
+            <div class="faq-answer">
+                Yes, we offer Cash on Delivery for all products all over Pakistan.
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- AMAZON STYLE FOOTER -->
+<footer style="background:#232f3e; color:white; margin-top:40px; font-family:Arial, sans-serif;">
+
+
+
+    <!-- Main Footer Sections -->
+    <div style="
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:space-between;
+        max-width:1200px;
+        margin:auto;
+        padding:40px 20px;
+    ">
+
+        <!-- Column 1 -->
+        <div style="flex:1; min-width:200px; margin-bottom:30px;">
+            <h3>Get to Know Us</h3>
+            <ul style="list-style:none; padding:0; line-height:1.9;">
+                <li><a href="#" style="color:#ddd; text-decoration:none;">About Us</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Careers</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Press Releases</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Our Blogs</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2 -->
+        <div style="flex:1; min-width:200px; margin-bottom:30px;">
+            <h3>Make Money With Us</h3>
+            <ul style="list-style:none; padding:0; line-height:1.9;">
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Sell on MyShop</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Advertise Your Products</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Become an Affiliate</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Fulfillment by MyShop</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div style="flex:1; min-width:200px; margin-bottom:30px;">
+            <h3>Customer Service</h3>
+            <ul style="list-style:none; padding:0; line-height:1.9;">
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Help Center</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Refund Policy</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Shipping Info</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Track My Order</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div style="flex:1; min-width:200px; margin-bottom:30px;">
+            <h3>Shop By Category</h3>
+            <ul style="list-style:none; padding:0; line-height:1.9;">
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Electronics</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Home & Living</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Beauty</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Fashion</a></li>
+                <li><a href="#" style="color:#ddd; text-decoration:none;">Grocery</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <hr style="border-color:#3a4553;">
+
+    <!-- Footer Bottom Section -->
+    <div style="text-align:center; padding:20px;">
+        
+
+        <p style="color:#ccc; margin-top:10px;">
+            © 2025 Mega Mall • All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script src="file.js">
+</script>
+
+</body>
+</html>
